@@ -1,0 +1,2 @@
+# RustMeInspection
+RustMeInspection
